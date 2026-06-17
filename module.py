@@ -9,6 +9,8 @@ class TestModule(TestCase):
         self.numbers2 = [100, 4, 1, -1, -4, -100]
         self.numbers3 = [1, 2, 3, 4, 5, 6, -2]
         self.numbers4 = [10, 20, 30, -3]
+        self.numbers5 = [100, 4, 1, -1, -4]
+        self.numbers6 = [100, 4, 1, -1, -4, -50]
 
     def test_is_sum_two(self):
         self.assertEqual(True, isSumTwo(self.numbers1, 4))
@@ -20,6 +22,7 @@ class TestModule(TestCase):
         self.assertEqual(100, maxNegativeRepr(self.numbers2))
         self.assertEqual(2, maxNegativeRepr(self.numbers3))
         self.assertEqual(-1, maxNegativeRepr(self.numbers4))
-
+        self.assertEqual(4, maxNegativeRepr(self.numbers5))
+        self.assertEqual(4, maxNegativeRepr(self.numbers6))
 if __name__ == '__main__':
     main()

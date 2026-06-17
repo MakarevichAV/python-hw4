@@ -7,12 +7,10 @@ def isSumTwo(numbers, sum):
     return False
 
 def maxNegativeRepr(numbers):
-    min_num = min(numbers)
+    nums = set(numbers)
     res = -1
-    if min_num >= 0:
-        return res
-    for i in numbers:
-        if i == -min_num:
-            res = i
+    for num in nums:
+        if num > 0 and -num in nums:
+            res = max(res, num)
     return res
 
